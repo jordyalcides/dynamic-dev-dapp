@@ -112,7 +112,7 @@ git clone https://bitbucket.org/dynamic_dev/dapp/src/main/
 Move into the project folder:
 
 ```bash
-cd dapp
+cd main
 ```
 
 ---
